@@ -1,6 +1,6 @@
 context:
   name: mdformat-front-matters
-  version: "1.1.0"
+  version: "2.0.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/mdformat_front_matters-${{ version }}.tar.gz
-  sha256: 490a7f8b198a422161ecc68232ec0c74724b5778596924f56b5dc7444d9ddb78
+  sha256: 46efabe93707699120c67d4b33b51fdb4cfe0e040acfb0f8212eb33c9a3e8a9a
 
 build:
   noarch: python
@@ -22,9 +22,9 @@ requirements:
     - uv-build >=0.9.10
   run:
     - python >=${{ python_min }}
-    - pyyaml >=6.0
     - mdformat >=0.7.19
     - mdit-py-plugins >=0.4.1
+    - ruamel.yaml >=0.18.16
     - toml >=0.10.0
 
 tests:
