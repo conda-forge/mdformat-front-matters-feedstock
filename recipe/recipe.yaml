@@ -1,6 +1,6 @@
 context:
   name: mdformat-front-matters
-  version: "2.0.0"
+  version: "2.2.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/mdformat_front_matters-${{ version }}.tar.gz
-  sha256: 46efabe93707699120c67d4b33b51fdb4cfe0e040acfb0f8212eb33c9a3e8a9a
+  sha256: 85caeeee6b7e8b7bfe050b6062bdc5eee7f6bf174686eb58fb29ed5021b0d1f9
 
 build:
   noarch: python
